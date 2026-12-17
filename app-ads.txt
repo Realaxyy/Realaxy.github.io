@@ -1,0 +1,4 @@
+# Realaxy Games - Google AdMob app-ads.txt
+# Google AdMob publisher ID'ni aldığında aşağıdaki satırın başındaki '#' işaretini kaldır ve pub-XXXXXXXXXXXXXXXX kısmını kendi ID'n ile değiştir:
+# When you get your Google AdMob publisher ID, uncomment the line below and replace pub-XXXXXXXXXXXXXXXX with your own ID:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

@@ -1,1 +1,303 @@
-<h1>Realaxy Games Çok Yakında!</h1>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090B0F">
+  <title>Realaxy Games — Atmosferik Bağımsız Oyunlar</title>
+  <meta name="description" content="Realaxy Games; atmosfer, gerilim ve 60 FPS mobil performans odağında bağımsız oyunlar geliştiren oyun stüdyosu. İlk yapım: Night Shift: 06:00 (MORIMART 24/7).">
+  <link rel="canonical" href="https://realaxy.games/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Realaxy Games">
+  <meta property="og:title" content="Realaxy Games — Atmosferik Bağımsız Oyunlar">
+  <meta property="og:description" content="Atmosfer, gerilim ve 60 FPS mobil performans odağında bağımsız oyunlar. İlk yapım: Night Shift: 06:00 (MORIMART 24/7).">
+  <meta property="og:url" content="https://realaxy.games/">
+  <meta property="og:image" content="https://realaxy.games/assets/images/og-cover.svg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Realaxy Games — Atmosferik Bağımsız Oyunlar">
+  <meta name="twitter:description" content="Atmosfer, gerilim ve 60 FPS mobil performans odağında bağımsız oyunlar. İlk yapım: Night Shift: 06:00 (MORIMART 24/7).">
+  <meta name="twitter:image" content="https://realaxy.games/assets/images/og-cover.svg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site-data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body data-page="home">
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="#top" aria-label="Realaxy Games">
+        <img class="brand-logo" src="assets/images/logo.svg" alt="Realaxy Games" width="175" height="36">
+      </a>
+
+      <nav class="nav-right" aria-label="Ana Menü">
+        <ul class="nav-links">
+          <li><a href="#games" data-i18n="nav.games">Oyunlar</a></li>
+          <li><a href="#featured" data-i18n="nav.featured">Öne Çıkan</a></li>
+          <li><a href="#about" data-i18n="nav.about">Hakkımızda</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">İletişim</a></li>
+        </ul>
+
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang-btn="tr" aria-pressed="true">TR</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menüyü aç/kapat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <ul class="mobile-nav-links">
+      <li><a href="#games" data-i18n="nav.games">Oyunlar</a></li>
+      <li><a href="#featured" data-i18n="nav.featured">Öne Çıkan</a></li>
+      <li><a href="#about" data-i18n="nav.about">Hakkımızda</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">İletişim</a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <span style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">REALAXY.GAMES</span>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang-btn="tr" aria-pressed="true">TR</button>
+        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="rec-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">BAĞIMSIZ OYUN STÜDYOSU // REALAXY.GAMES</span>
+          </div>
+          <h1 class="hero-title" data-i18n="hero.title">Atmosferik Bağımsız Oyunlar</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Oyuncu deneyimini, sinematik atmosferi ve akıcı 60 FPS performansı merkeze alan bağımsız yapımlar üretiyoruz. İlk gece vardiyamız başlıyor.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#games" data-i18n="hero.ctaGames">Oyunlarımızı Keşfet</a>
+            <a class="btn btn-secondary" href="#featured" data-i18n="hero.ctaFeatured">Night Shift: 06:00</a>
+          </div>
+        </div>
+
+        <!-- BodyCam HUD Showcase -->
+        <aside class="hud-frame" aria-label="Night Shift: 06:00 BodyCam HUD">
+          <div class="hud-topbar">
+            <span class="hud-rec-group">
+              <span class="rec-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.hud.rec">REC</span>
+              <span style="color: var(--text-muted);">•</span>
+              <span data-i18n="hero.hud.cam">BODYCAM // 04</span>
+            </span>
+            <span id="hud-live-clock">00:42:18</span>
+          </div>
+
+          <div class="hud-viewport">
+            <svg class="hud-viewport-art" viewBox="0 0 480 300" preserveAspectRatio="none" fill="none" aria-hidden="true">
+              <rect x="44" y="42" width="110" height="216" stroke="#E5A93C" stroke-opacity="0.22"/>
+              <rect x="326" y="42" width="110" height="216" stroke="#E5A93C" stroke-opacity="0.22"/>
+              <line x1="154" y1="42" x2="208" y2="112" stroke="#E8F1F5" stroke-opacity="0.14"/>
+              <line x1="326" y1="42" x2="272" y2="112" stroke="#E8F1F5" stroke-opacity="0.14"/>
+              <line x1="154" y1="258" x2="208" y2="188" stroke="#E8F1F5" stroke-opacity="0.14"/>
+              <line x1="326" y1="258" x2="272" y2="188" stroke="#E8F1F5" stroke-opacity="0.14"/>
+              <rect x="208" y="112" width="64" height="76" stroke="#D94444" stroke-opacity="0.4" stroke-dasharray="5 4"/>
+              <circle cx="240" cy="150" r="78" stroke="#E5A93C" stroke-opacity="0.12"/>
+            </svg>
+            <div class="hud-viewport-overlay">
+              <span data-i18n="hero.hud.unit">MORIMART 24/7</span>
+              <span>ISO 3200 // F1.8</span>
+            </div>
+            <div class="hud-viewport-center">
+              <span class="hud-game-label">MORIMART 24/7</span>
+              <h2 class="hud-game-title">Night Shift: 06:00</h2>
+            </div>
+          </div>
+
+          <div class="hud-stats">
+            <div class="hud-stat">
+              <span class="hud-stat-label" data-i18n="hero.hud.shiftLabel">VARDİYA HEDEFİ</span>
+              <span class="hud-stat-value" data-i18n="hero.hud.shiftValue">00:00 → 06:00</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-stat-label" data-i18n="hero.hud.anomaliesLabel">ANOMALİ</span>
+              <span class="hud-stat-value" data-i18n="hero.hud.anomaliesValue">35+ TESPİT</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-stat-label" data-i18n="hero.hud.fpsLabel">HEDEF</span>
+              <span class="hud-stat-value" data-i18n="hero.hud.fpsValue">60 FPS MOBİL</span>
+            </div>
+          </div>
+
+          <div class="hud-footer-bar">
+            <span data-i18n="hero.hud.status">SİNYAL AKTİF • ANDROID</span>
+            <span>UE5 MOBILE</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Game: Night Shift: 06:00 -->
+    <section id="featured" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="featured.eyebrow">ÖNE ÇIKAN İLK YAPIM</span>
+        </div>
+
+        <div class="featured-shell">
+          <div class="featured-top">
+            <div class="featured-title-wrap">
+              <span id="featured-status" class="status-pill status-pill--dev">GELİŞTİRİLİYOR • ANDROID</span>
+              <h2 id="featured-title">Night Shift: 06:00</h2>
+              <span id="featured-subtitle" class="featured-subtitle">MORIMART 24/7</span>
+            </div>
+
+            <div id="featured-store-actions" class="featured-store-actions"></div>
+          </div>
+
+          <p id="featured-desc" class="featured-desc"></p>
+
+          <div id="featured-features-grid" class="features-grid"></div>
+
+          <div class="gallery-header">
+            <h3 data-i18n="featured.galleryTitle">BodyCam Kayıt Önizlemeleri</h3>
+            <span class="gallery-hint" data-i18n="featured.galleryHint">Büyütmek için bir kareye tıklayın</span>
+          </div>
+
+          <div id="featured-gallery-grid" class="gallery-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Games & Upcoming Projects -->
+    <section id="games" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="games.eyebrow">STÜDYO KATALOĞU</span>
+          <h2 class="section-title" data-i18n="games.title">Tüm Oyunlar &amp; Projeler</h2>
+          <p class="section-subtitle" data-i18n="games.subtitle">
+            Geliştirmekte olduğumuz ve yakında duyuracağımız bağımsız yapımlar.
+          </p>
+        </div>
+
+        <div id="games-filter-bar" class="filter-bar" role="group" aria-label="Oyun Filtreleri"></div>
+        <div id="games-grid" class="games-grid"></div>
+      </div>
+    </section>
+
+    <!-- About Studio -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="eyebrow" data-i18n="about.eyebrow">STÜDYO HAKKINDA</span>
+          <h2 class="section-title" data-i18n="about.title">Detaylarda Gizlenen Atmosfer</h2>
+          <p data-i18n="about.p1"></p>
+          <p data-i18n="about.p2"></p>
+        </div>
+
+        <div class="tech-panel">
+          <h3 class="tech-panel-title" data-i18n="about.techTitle">KULLANILAN TEKNOLOJİLER</h3>
+          <div id="about-tech-grid" class="tech-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Community -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="contact.eyebrow">İLETİŞİM &amp; TOPLULUK</span>
+          <h2 class="section-title" data-i18n="contact.title">Bize Ulaşın</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle"></p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="contact-label" data-i18n="contact.emailLabel">RESMİ STÜDYO E-POSTASI</span>
+            <a id="contact-email-link" class="email-display" href="mailto:contact@realaxy.games">contact@realaxy.games</a>
+            <div class="contact-actions">
+              <button type="button" id="contact-copy-btn" class="btn btn-primary" data-i18n="contact.copyBtn">E-postayı Kopyala</button>
+              <a id="contact-mail-btn" class="btn btn-secondary" href="mailto:contact@realaxy.games" data-i18n="contact.mailBtn">E-posta Gönder</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-label" data-i18n="contact.socialLabel">TOPLULUK &amp; MAĞAZALAR</span>
+            <div id="contact-social-list" class="social-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-copy">
+          © <span id="footer-year">2026</span> Realaxy Games — <span data-i18n="footer.rights">Tüm hakları saklıdır.</span>
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="privacy.html" data-i18n="footer.privacy">Gizlilik Politikası</a>
+        <a href="terms.html" data-i18n="footer.terms">Kullanım Şartları</a>
+        <a href="#top" data-i18n="footer.backToTop">Yukarı Dön</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang-btn="tr" aria-pressed="true">TR</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="lightbox-title" class="modal-title">BodyCam</h3>
+        <button type="button" class="modal-close" aria-label="Kapat">×</button>
+      </div>
+      <div id="lightbox-stage" class="lightbox-stage"></div>
+      <div class="lightbox-footer">
+        <span id="lightbox-caption" style="color: var(--text-secondary); font-size: 0.92rem;"></span>
+        <div class="lightbox-nav">
+          <button type="button" id="lightbox-prev" class="btn btn-ghost" aria-label="Previous">←</button>
+          <button type="button" id="lightbox-next" class="btn btn-ghost" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Game Detail Modal -->
+  <div id="game-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="game-modal-title">
+    <div class="modal-dialog modal-dialog--narrow">
+      <div class="modal-header">
+        <h3 id="game-modal-title" class="modal-title">Game</h3>
+        <button type="button" class="modal-close" aria-label="Kapat">×</button>
+      </div>
+      <div id="game-modal-body"></div>
+    </div>
+  </div>
+</body>
+</html>

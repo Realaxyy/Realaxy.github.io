@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#090B0F"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#1E2532" stroke-width="1.5"/>
+  <!-- Tactical Viewfinder Corners -->
+  <path d="M12 20V12H20" stroke="#E5A93C" stroke-width="2.5" stroke-linecap="square"/>
+  <path d="M44 12H52V20" stroke="#E5A93C" stroke-width="2.5" stroke-linecap="square"/>
+  <path d="M12 44V52H20" stroke="#E5A93C" stroke-width="2.5" stroke-linecap="square"/>
+  <path d="M44 52H52V44" stroke="#E5A93C" stroke-width="2.5" stroke-linecap="square"/>
+  <!-- Geometric R Emblem -->
+  <path d="M22 45V19H34.5C39.2 19 42.5 22 42.5 26.5C42.5 30.3 39.9 33.1 36.1 33.8L43.2 45H37.2L30.8 34.4H27V45H22ZM27 29.9H34C36.3 29.9 37.6 28.6 37.6 26.6C37.6 24.6 36.3 23.4 34 23.4H27V29.9Z" fill="#E8F1F5"/>
+  <!-- REC Indicator Dot -->
+  <circle cx="46" cy="18" r="2.5" fill="#D94444"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 44" width="240" height="44" fill="none">
+  <!-- Emblem -->
+  <rect x="2" y="2" width="40" height="40" rx="9" fill="#10141C" stroke="#252E3E" stroke-width="1.5"/>
+  <path d="M9 14V9H14" stroke="#E5A93C" stroke-width="2" stroke-linecap="square"/>
+  <path d="M30 9H35V14" stroke="#E5A93C" stroke-width="2" stroke-linecap="square"/>
+  <path d="M9 30V35H14" stroke="#E5A93C" stroke-width="2" stroke-linecap="square"/>
+  <path d="M30 35H35V30" stroke="#E5A93C" stroke-width="2" stroke-linecap="square"/>
+  <path d="M15.5 30.5V13.5H23.6C26.7 13.5 28.8 15.4 28.8 18.4C28.8 20.9 27.1 22.7 24.6 23.2L29.3 30.5H25.3L21.2 23.6H18.8V30.5H15.5ZM18.8 20.6H23.3C24.8 20.6 25.6 19.8 25.6 18.4C25.6 17.1 24.8 16.3 23.3 16.3H18.8V20.6Z" fill="#E8F1F5"/>
+  <circle cx="31.5" cy="12.5" r="1.8" fill="#D94444"/>
+  <!-- Wordmark -->
+  <text x="54" y="24" fill="#E8F1F5" font-family="Space Grotesk, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="0.06em">REALAXY</text>
+  <text x="54" y="36" fill="#E5A93C" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="0.24em">GAMES</text>
+</svg>
